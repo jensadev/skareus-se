@@ -38,7 +38,7 @@ eleventyNavigation:
 
 ## K﻿onstprojekt
 
-* F﻿otoatelje i Köpmanholmen, 80-års-firande 2009 
+* F﻿otoateljen i Köpmanholmen, 80-års-firande 2009 
 * K﻿öpmanholmens Hjärta, 2011
 * P﻿åstigarna / I transit, Köpmanholmen 2013
 * K﻿öpmanholmens Fabriksträdgård, fr.o.m.2015
