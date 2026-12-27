@@ -36,6 +36,13 @@ eleventyNavigation:
 * B﻿rynge konsthall, 2025
 * S﻿keppsmalens dansbana, 2025
 
+## K﻿onstprojekt
+
+* F﻿otoatelje i Köpmanholmen, 80-års-firande 2009 
+* K﻿öpmanholmens Hjärta, 2011
+* P﻿åstigarna / I transit, Köpmanholmen 2013
+* K﻿öpmanholmens Fabriksträdgård, fr.o.m.2015
+
 ## Representerad
 
 * Umeå Kommun, Stadshuset och flera daghem
@@ -51,3 +58,9 @@ eleventyNavigation:
 * Ett hundratal olika böcker och animationer till sex datorprogram.
 * Står som författare till sju av böckerna.
 * Affischer, bl.a. till Holmöns Visfestival
+
+## S﻿tipendium m.m.
+
+* B﻿yggnads kulturstipendium 2015
+* K﻿ulturbryggan, 2017
+* A﻿rne Söderbergs Hembygdsstipendium 2025
