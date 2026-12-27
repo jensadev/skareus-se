@@ -32,6 +32,9 @@ eleventyNavigation:
 * Örnsköldsviks museum, 2010, 2020
 * öKKV/Galleri Lokomotiv/medlemsutställning 2014-2021
 * Mannaminne, 2022
+* K﻿ramfors konthall, 2025
+* B﻿rynge konsthall, 2025
+* S﻿keppsmalens dansbana, 2025
 
 ## Representerad
 
