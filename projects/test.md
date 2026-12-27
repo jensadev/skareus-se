@@ -2,7 +2,7 @@
 title: Kramfors konsthall
 date: 2026-12-27T15:33:20.762Z
 year: 2025
-summary: Utställningen Trådar & Träd visades på Kramfors konsthall 10/8 - 2/9
+summary: Utställningen Trådar & Träd visades på Kramfors konsthall 5/4 - 28/4
 featureimage: /static/img/vernwebkk.jpg
 tags:
   - projects
