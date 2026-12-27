@@ -30,7 +30,7 @@ eleventyNavigation:
 * Norrbyskär 2000
 * Köpmanholmen 2009, 2013, 2016, 2019, 2021
 * Örnsköldsviks museum, 2010, 2020
-* öKKV/Galleri Lokomotiv/medlemsutställning 2014-2021
+* öKKV/Galleri Lokomotiv/medlemsutställning 2014-2026
 * Mannaminne, 2022
 * K﻿ramfors konthall, 2025
 * B﻿rynge konsthall, 2025
